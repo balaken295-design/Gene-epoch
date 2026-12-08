@@ -99,6 +99,57 @@ body{background:#f5f8f7;color:#17323a}
 #contact .enquiry-form label{color:#28474d}
 @media(max-width:680px){.hero{min-height:calc(100svh - 68px);padding:54px 22px 62px}.hero>div:first-child{width:100%}.hero h1{font-size:clamp(38px,10vw,54px);line-height:1.08}.hero .actions{align-items:stretch}.hero .actions .btn{justify-content:center}.track-body{padding:20px}.track{border-radius:16px}}
 @media(prefers-reduced-motion:reduce){.track{transition:none}}
+
+/* Unified Gene Epoch brand palette — deep ocean, sea-glass and botanical neutrals */
+:root{--ge-ink:#15343b;--ge-muted:#5f7478;--ge-deep:#092a35;--ge-teal:#147d70;--ge-mint:#dff2ec;--ge-paper:#f4f8f6;--ge-line:#dce9e4;--ge-white:#ffffff}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--ge-paper);color:var(--ge-ink)}
+header{background:rgba(249,252,250,.96)!important;border-bottom:1px solid rgba(20,83,75,.12)!important;box-shadow:0 4px 22px rgba(18,57,54,.045);backdrop-filter:blur(16px)}
+header .nav{color:var(--ge-ink)}
+header a{color:#34545a}
+header a:hover{color:var(--ge-teal)}
+header .btn,header .nav-cta{box-shadow:0 7px 18px rgba(20,125,112,.16)}
+main{background:var(--ge-paper)}
+#programmes{position:relative;background:linear-gradient(180deg,#edf6f2 0%,#f7faf8 58%,#eef5f2 100%)}
+#programmes:before,#track-details:before,#about:before{content:"";display:block;position:absolute;inset:0;pointer-events:none;opacity:.38;background-image:radial-gradient(circle at 8% 16%,rgba(46,153,130,.12) 0 1px,transparent 1.8px),radial-gradient(circle at 92% 72%,rgba(50,119,147,.10) 0 1px,transparent 1.8px);background-size:34px 34px,46px 46px}
+#programmes>.wrap,#track-details>.wrap,#about>.wrap{position:relative;z-index:1}
+.section-head h2{color:var(--ge-ink)}
+.section-head p{color:var(--ge-muted)}
+.eyebrow{color:var(--ge-teal)}
+#track-details{position:relative;background:linear-gradient(145deg,#e8f2ef 0%,#f4f8f6 52%,#eaf3f0 100%)}
+.track-detail-grid{gap:20px}
+.track-detail{background:rgba(255,255,255,.91)!important;border:1px solid #d8e7e1!important;border-radius:18px!important;box-shadow:0 10px 30px rgba(19,63,58,.055);backdrop-filter:blur(8px)}
+.track-detail h3,.track-detail h4{color:#173d43}
+.track-detail p,.track-detail li{color:#5a7074}
+.detail-tag{color:var(--ge-teal)!important;background:#e4f3ed!important;border-radius:999px;padding:7px 11px}
+#experience{background:linear-gradient(180deg,#fbfcfb 0%,#edf5f2 100%)}
+#experience .feature{background:linear-gradient(135deg,#ffffff 0%,#f0f7f4 100%);border:1px solid #e0ebe6;border-radius:26px;padding:clamp(20px,3vw,34px);box-shadow:0 18px 44px rgba(17,57,54,.065)}
+#experience .feature-photo{border-radius:18px}
+#experience .process>div{border-left-color:#198b79;background:linear-gradient(100deg,#e4f3ed,#f7fbf9);color:#23484b}
+#experience .process small{color:#607579}
+#about{position:relative;background:linear-gradient(150deg,#e7f3ee 0%,#f5f9f7 55%,#eaf3f0 100%)}
+.benefit-grid{gap:18px}
+#about .benefit{background:rgba(255,255,255,.9);border:1px solid #d9e8e1;box-shadow:0 12px 30px rgba(21,69,61,.055);transition:transform .22s ease,box-shadow .22s ease}
+#about .benefit:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(21,69,61,.10)}
+#about .benefit h3{color:#173d43}
+#about .benefit p{color:#607579}
+#contact{position:relative;overflow:hidden;background:radial-gradient(ellipse at 88% 12%,rgba(56,159,139,.25),transparent 38%),radial-gradient(ellipse at 8% 100%,rgba(48,116,145,.24),transparent 42%),linear-gradient(125deg,#082832 0%,#10434a 55%,#123b43 100%)}
+#contact:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(206,244,230,.17) .7px,transparent .7px);background-size:22px 22px;opacity:.24}
+#contact>.wrap{position:relative;z-index:1}
+#contact .eyebrow{color:#9ce4ce}
+#contact h2{color:#f5fffb}
+#contact p{color:#c9e0da}
+#contact .enquiry-form{background:linear-gradient(155deg,#fff 0%,#f1f8f5 100%);border:1px solid rgba(220,241,232,.8);box-shadow:0 22px 52px rgba(0,0,0,.2)}
+#contact .enquiry-form input,#contact .enquiry-form select,#contact .enquiry-form textarea{background:#fbfdfc;border:1px solid #d7e6df;color:#183a40;border-radius:10px}
+#contact .enquiry-form input:focus,#contact .enquiry-form select:focus,#contact .enquiry-form textarea:focus{outline:2px solid rgba(31,143,119,.24);border-color:#258d79}
+footer{background:#071f29!important;color:#d8e9e4!important;border-top:1px solid rgba(141,207,184,.16)}
+footer a{color:#b8ded1}
+footer a:hover{color:#fff}
+footer p,footer small{color:#a8c1bc}
+.btn:not(.outline){box-shadow:0 8px 20px rgba(20,125,112,.15)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(36,157,130,.45);outline-offset:3px}
+@media(max-width:680px){#experience .feature{padding:18px;border-radius:18px}#experience .feature-photo{border-radius:14px}#contact .enquiry-form{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#about .benefit{transition:none}}
 </style>
 </head>
 <body><header><div class="wrap nav">

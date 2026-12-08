@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gene Epoch | Hands-on Internship Programme in Life Sciences</title>
+<meta name="claude:search" content="Website for Gene Epoch, a life sciences internship brand tagline Unfolding Life, Inspiring Learners. Visitors browse five lab and computational tracks, see what they learn, and contact the team by email, phone or Instagram. Light purple and green design with a DNA helix; similar in structure to biotech training sites like Bversity.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f7f5fc;--surface:#fff;--ink:#1d1633;--mute:#5d5675;--line:#e3ddf1;--purple:#6b3fb5;--green:#2e8b57;--teal:#14899a;--orange:#d9822b;--pink:#c2438f;--accent:var(--purple);--tint:#efe8fb;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14101f;--surface:#1e1830;--ink:#f1edfa;--mute:#b2a9c9;--line:#342b4d;--purple:#a483e6;--green:#58c088;--teal:#4cc3d3;--orange:#f0a85c;--pink:#e47bb9;--tint:#2a2144;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14101f;--surface:#1e1830;--ink:#f1edfa;--mute:#b2a9c9;--line:#342b4d;--purple:#a483e6;--green:#58c088;--teal:#4cc3d3;--orange:#f0a85c;--pink:#e47bb9;--tint:#2a2144;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font:800 20px 'Bricolage Grotesque',sans-serif;text-decoration:none}
+.brand svg{width:38px;height:38px}
+nav a{margin-left:20px;text-decoration:none;font-weight:500;color:var(--mute)}
+nav a:hover{color:var(--accent)}
+.btn{display:inline-block;background:var(--purple);color:#fff;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.hero{padding:56px 0 48px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,62px);font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--mute);font-size:19px;max-width:52ch;margin:18px 0 26px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.helix{width:100%;max-width:300px;margin:0 auto;display:block}
+.strip{background:var(--surface);border:1px solid var(--line);border-radius:18px;display:grid;grid-template-columns:repeat(5,1fr);text-align:center}
+.strip div{padding:18px 8px;font:700 15px 'Bricolage Grotesque',sans-serif;border-left:1px solid var(--line)}
+.strip div:first-child{border-left:0}
+.strip span{display:block;font:400 13px Figtree,sans-serif;color:var(--mute);margin-top:2px}
+section{padding:64px 0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:10px}
+.lead{color:var(--mute);max-width:60ch;margin:0 0 28px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px}
+.tabs button{flex:0 0 auto;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:10px 16px;border-radius:999px;font:600 15px Figtree,sans-serif;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.panel{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--accent);border-radius:16px;padding:28px;display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.panel h3{font-size:26px;margin-bottom:12px;color:var(--accent)}
+.panel ul{margin:0;padding-left:20px;columns:2;column-gap:28px}
+.panel li{margin-bottom:6px;break-inside:avoid}
+.outcome{background:var(--tint);border-radius:12px;padding:20px;align-self:start}
+.outcome b{font-family:'Bricolage Grotesque',sans-serif;font-size:18px;display:block;margin-bottom:6px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:s}
+.steps div{padding:18px 16px;border-left:3px solid var(--purple);background:var(--surface);counter-increment:s}
+.steps div:nth-child(2){border-color:var(--green)}.steps div:nth-child(3){border-color:var(--teal)}.steps div:nth-child(4){border-color:var(--orange)}.steps div:nth-child(5){border-color:var(--pink)}
+.steps b{display:block;font-family:'Bricolage Grotesque',sans-serif}
+.steps small{color:var(--mute);font-size:14px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.why div{padding:24px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
+.why h3{font-size:21px;margin-bottom:6px}
+.why p{margin:0;color:var(--mute)}
+.contact{background:var(--ink);color:var(--bg);border-radius:24px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.contact h2{color:var(--bg)}
+.contact p{opacity:.8;margin:0}
+.rows a{display:flex;flex-direction:column;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18);text-decoration:none}
+.rows small{opacity:.65;font-size:13px}
+.rows b{font-size:19px;font-weight:600;word-break:break-all}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:820px){.hero,.panel,.contact{grid-template-columns:1fr}.strip,.steps,.why{grid-template-columns:1fr 1fr}.strip div{border-left:0;border-top:1px solid var(--line)}.panel ul{columns:1}nav{display:none}.contact{padding:28px}.helix{max-width:200px}}
+@media(max-width:480px){.strip,.steps,.why{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Gene Epoch home">
+<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="#6b3fb5" stroke-width="3"/><path d="M20 12c14 8 14 32 0 40M44 12c-14 8-14 32 0 40" fill="none" stroke="#2e8b57" stroke-width="3" stroke-linecap="round"/><path d="M22 20h20M20 32h24M22 44h20" stroke="#6b3fb5" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="32" r="4.5" fill="#14899a"/></svg>
+Gene Epoch</a>
+<nav><a href="#programmes">Programmes</a><a href="#how">How it works</a><a href="#why">Why us</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<div>
+<h1>Hands-on internship programme in life sciences</h1>
+<p>Integrated training in molecular biology, plant biotechnology, bioinformatics, microbiology and applied biochemistry. Work through real research workflows with expert mentorship and earn a skill certificate.</p>
+<div class="cta"><a class="btn" href="#contact">Enquire now</a><a class="btn alt" href="#programmes">See the five tracks</a></div>
+</div>
+<svg class="helix" viewBox="0 0 200 320" role="img" aria-label="DNA double helix">
+<g fill="none" stroke-width="5" stroke-linecap="round"><path d="M50 10C170 50 170 110 50 160S-70 270 50 310" stroke="#6b3fb5"/><path d="M150 10C30 50 30 110 150 160S270 270 150 310" stroke="#2e8b57"/></g>
+<g stroke="#14899a" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M86 27h28M64 55h72M62 80h76M82 105h36M100 138v0M82 190h36M62 215h76M64 240h72M86 275h28"/></g>
+</svg>
+</div>
+<div class="strip" role="list">
+<div role="listitem">Hands-on training<span>Wet lab and computational</span></div>
+<div role="listitem">Real research workflow<span>From idea to report</span></div>
+<div role="listitem">Expert mentorship<span>Guided at every step</span></div>
+<div role="listitem">Skill certification<span>For your portfolio</span></div>
+<div role="listitem">Discover and innovate<span>Build your own questions</span></div>
+</div>
+</div>
+
+<section id="programmes"><div class="wrap">
+<h2>Choose your research track</h2>
+<p class="lead">Five tracks, each with its own learning workflow and a clear outcome you can describe in an interview or application.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="panel" id="panel" role="tabpanel"></div>
+</div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+<h2>What you get from every track</h2>
+<p class="lead">Each internship is built around practical work rather than lectures.</p>
+<div class="steps">
+<div><b>Build practical skills</b><small>Run the techniques yourself, bench or software.</small></div>
+<div><b>Follow a real workflow</b><small>Move from a research question to a result.</small></div>
+<div><b>Learn from mentors</b><small>Get feedback on your method and your data.</small></div>
+<div><b>Gain research exposure</b><small>Use the same databases and tools researchers use.</small></div>
+<div><b>Work on real projects</b><small>Finish with a certificate and work to show.</small></div>
+</div>
+</div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap">
+<h2>Who it is for</h2>
+<p class="lead">Students and early-career learners in the life sciences who want experience beyond the textbook.</p>
+<div class="why">
+<div><h3>Biotechnology and biochemistry students</h3><p>Add lab techniques and a research workflow to your resume.</p></div>
+<div><h3>Microbiology and plant science students</h3><p>Practise culture, isolation, extraction and assays.</p></div>
+<div><h3>Aspiring bioinformaticians</h3><p>Learn sequence analysis, docking and data visualisation.</p></div>
+</div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap">
+<div class="contact">
+<div>
+<h2>Start your internship with Gene Epoch</h2>
+<p>Tell us which track interests you, your course and your year. We will reply with dates and details.</p>
+</div>
+<div class="rows">
+<a href="mailto:geneepoch@gmail.com"><small>Email</small><b>geneepoch@gmail.com</b></a>
+<a href="tel:+919791897305"><small>Call or WhatsApp</small><b>97918 97305</b></a>
+<a href="https://www.instagram.com/gene_epoch" target="_blank" rel="noopener"><small>Instagram</small><b>@gene_epoch</b></a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">Gene Epoch: Unfolding Life, Inspiring Learners.</div></footer>
+
+<script>
+var T=[
+{n:"Molecular biology and genetic engineering",s:"Molecular biology",c:"--purple",o:"Understand the complete gene cloning workflow from sequence selection to sequence confirmation.",l:["Research databases and sequence retrieval","Primer designing and in-silico PCR","DNA and plasmid isolation","DNA quantification and PCR","Agarose gel electrophoresis and gel elution","Competent-cell preparation and bacterial transformation","Cloning workflow using SnapGene","Sanger sequencing and chromatogram interpretation","Multiple sequence alignment using MEGA"]},
+{n:"Plant biotechnology and phytochemical research",s:"Plant biotechnology",c:"--green",o:"Understand how medicinal plant research progresses from plant material to preliminary biochemical investigation.",l:["Medicinal plant research","Literature search using PubMed and NCBI","Plant sample processing and extraction","Qualitative phytochemical analysis","Callus induction and subculturing","Cell suspension culture demonstration","DNA isolation from plant tissue","Extraction protein estimation","Enzyme activity assay using basic methods"]},
+{n:"Bioinformatics, genomics and drug discovery",s:"Bioinformatics",c:"--teal",o:"Develop a complete computational research workflow and produce a preliminary research report.",l:["NCBI, PubMed and UniProt database exploration","Sequence retrieval and annotation","Multiple sequence alignment using MEGA","Primer design","Introduction to RNA-seq and transcriptomics","Molecular docking","Protein-ligand interaction analysis","GraphPad Prism and data visualisation"]},
+{n:"Microbiology and industrial biotechnology",s:"Microbiology",c:"--orange",o:"Understand microbial handling, screening and industrial applications.",l:["Microbial research and biosafety","Media preparation and sterilisation","Bacterial culture techniques","Isolation and identification of microorganisms","Bacterial inhibition assay","DNA isolation from microbial cultures","PCR demonstration","Protein estimation and enzyme assays"]},
+{n:"Advanced biochemistry, biomaterials and nanotechnology",s:"Biochemistry",c:"--pink",o:"Understand the relationship between biochemical formulation, material synthesis and analytical characterisation.",l:["Literature review and research problem identification","Protein extraction and quantification","Protein induction and purification demonstration","Bradford assay","Enzyme activity and immobilisation","Nanocarrier formulation","Metal-organic framework (MOF) synthesis","Introduction to XRD and FTIR"]}];
+var tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+function show(i){
+ var t=T[i];
+ document.documentElement.style.setProperty('--accent','var('+t.c+')');
+ [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j==i)});
+ panel.innerHTML='<div><h3>'+t.n+'</h3><b>Learning workflow</b><ul>'+t.l.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul></div><div class="outcome"><b>Student outcome</b>'+t.o+'<p style="margin:16px 0 0"><a class="btn" href="mailto:geneepoch@gmail.com?subject='+encodeURIComponent('Internship enquiry: '+t.n)+'">Enquire about this track</a></p></div>';
+}
+T.forEach(function(t,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=t.s;b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+</script>
+</body>
+</html>

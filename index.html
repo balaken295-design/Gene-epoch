@@ -212,6 +212,117 @@ footer{background:#092f35;color:#d7ebe5;padding:34px 0 42px}
 @media(min-width:768px) and (max-width:1024px){.tracks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Stock imagery can be replaced by local files in /images; keep descriptive alt text on every image. */
 
+
+/* === Gene Epoch visual refresh: vibrant, consistent and responsive === */
+:root{
+ --ink:#102f38;--muted:#587078;--green:#087f68;--mint:#dff8ee;--teal:#075d70;
+ --paper:#f5faf8;--line:#d8e9e3;--shadow:0 22px 60px rgba(8,55,58,.12);
+ --ge-coral:#ff8b69;--ge-blue:#2b83a6;--ge-lime:#c9f36b;
+}
+body{background:var(--paper);color:var(--ink);overflow-x:hidden}
+.wrap{width:min(1200px,calc(100% - 56px))}
+header{background:rgba(247,251,249,.88);box-shadow:0 5px 24px rgba(9,54,57,.035)}
+.brand{gap:12px}.brand img{box-shadow:0 5px 16px rgba(7,92,83,.13)}
+.navlinks{gap:clamp(16px,2.2vw,30px)}.navlinks a{transition:color .2s ease}
+.nav-cta,.btn{background:linear-gradient(120deg,#087f68,#0c7180);box-shadow:0 9px 22px rgba(8,127,104,.18);transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
+.nav-cta:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 15px 28px rgba(8,127,104,.24);filter:saturate(1.12)}
+.hero{position:relative;padding-top:76px;padding-bottom:76px;gap:clamp(28px,5vw,68px)}
+.hero:before{content:"";position:absolute;z-index:-1;width:520px;height:520px;right:-170px;top:-110px;border-radius:50%;background:radial-gradient(circle,rgba(73,204,165,.16),rgba(73,204,165,0) 68%);pointer-events:none}
+.hero h1{letter-spacing:-2.6px;line-height:1.04}
+.hero h1 em{background:linear-gradient(100deg,#087f68,#159db0 70%,#f08a69);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-copy{line-height:1.75;font-size:clamp(16px,1.4vw,19px)}
+.hero-visual{min-height:500px}
+.hero-photo{border-radius:34px;box-shadow:0 28px 70px rgba(7,43,54,.2)}
+.float-card{border-radius:18px;box-shadow:0 16px 38px rgba(7,43,54,.2)}
+.trust{background:#fff}
+.trust-row{grid-template-columns:repeat(4,minmax(0,1fr))}
+.trust-item{padding:25px 18px}.trust-icon{background:linear-gradient(135deg,#dff8ee,#dcefff);color:#087f68}
+section{padding:clamp(62px,7vw,96px) 0}
+.section-head{max-width:760px;margin-bottom:42px}
+.section-head h2,.feature h2{letter-spacing:-1.8px;line-height:1.12}
+.section-head p{font-size:16px;line-height:1.8}
+.tracks{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.track{border-radius:24px;border-color:#e0ece7;box-shadow:0 10px 30px rgba(11,59,58,.055);transition:transform .32s cubic-bezier(.2,.8,.2,1),box-shadow .32s,border-color .32s}
+.track:hover{transform:translateY(-8px);box-shadow:0 24px 55px rgba(11,59,58,.13);border-color:#a9d9c8}
+.track img{height:210px;transition:transform .5s ease}
+.track:hover img{transform:scale(1.035)}
+.track-body{padding:25px}
+.track-num{color:#087f68;letter-spacing:1.6px}
+.track h3{line-height:1.22}
+.track p{line-height:1.7}
+.track-link{padding-bottom:3px;border-bottom:1px solid rgba(8,127,104,.28)}
+.feature{gap:clamp(30px,5vw,70px)}
+.feature-photo{border-radius:30px;box-shadow:0 25px 60px rgba(7,43,54,.16)}
+.process{gap:12px}.process div{border-radius:17px;transition:transform .25s,border-color .25s}
+.process div:hover{transform:translateY(-4px);border-color:#9dd9c5}
+.benefits{background:linear-gradient(135deg,#eaf8f2 0%,#eef7fb 100%)}
+.benefit-grid{gap:20px}
+.benefit{border-radius:22px;padding:28px;box-shadow:0 8px 26px rgba(10,63,61,.045);transition:transform .25s,box-shadow .25s}
+.benefit:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.benefit .symbol{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#dff8ee,#e4f1ff)}
+.benefit h3{line-height:1.3}
+.cta-band{position:relative;overflow:hidden;background:linear-gradient(115deg,#083f49,#087b72 70%,#1496a0);border-radius:30px;padding:clamp(28px,4vw,52px);box-shadow:0 24px 60px rgba(7,75,75,.17)}
+.cta-band:after{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:12%;top:-160px;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 70px rgba(255,255,255,.025);pointer-events:none}
+.cta-band .btn{position:relative;z-index:1;background:#d9f99d;color:#143c38!important;box-shadow:none}
+.faq{border-radius:18px;padding:23px;transition:border-color .2s,transform .2s}
+.faq:hover{border-color:#a8d9c8;transform:translateY(-2px)}
+.contact{border-radius:28px;box-shadow:0 24px 65px rgba(5,63,69,.18)}
+.contact h2{letter-spacing:-1.5px;line-height:1.12}
+.contact-links a{border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.055);transition:background .2s,transform .2s}
+.contact-links a:hover{border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.12);transform:translateX(4px)}
+.enquiry-form{background:#fff;border-radius:20px;padding:25px}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{border-color:#dceae5;background:#f8fbfa;transition:border-color .2s,box-shadow .2s}
+.enquiry-form input:focus,.enquiry-form select:focus,.enquiry-form textarea:focus{outline:none;border-color:#159b80;box-shadow:0 0 0 3px rgba(21,155,128,.12)}
+footer{padding:38px 0 48px}
+.foot{border-top:1px solid var(--line);padding-top:28px}
+.whatsapp-float{box-shadow:0 12px 30px rgba(6,91,68,.24);transition:transform .2s}
+.whatsapp-float:hover{transform:translateY(-4px)}
+/* Keep the cinematic intro, but align it with the refreshed brand palette */
+.gene-intro{background:radial-gradient(ellipse at 76% 42%,#135b69 0%,#092d42 43%,#061725 100%)}
+.intro-kicker{color:#c9f36b}
+@media(max-width:1024px){
+ .hero{gap:28px}.hero-visual{min-height:430px}.hero-photo{height:400px}
+ .tracks{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .trust-item{padding:20px 12px}
+}
+@media(max-width:767px){
+ .wrap{width:calc(100% - 34px)}
+ .hero{padding:48px 0 54px;min-height:unset;display:grid;grid-template-columns:1fr;gap:28px}
+ .hero>div:first-child{width:100%;max-width:none;padding:0}
+ .hero h1{font-size:clamp(39px,10vw,56px);letter-spacing:-1.8px}
+ .hero-copy{font-size:16px}
+ .hero-visual{position:relative;inset:auto;min-height:340px;width:100%}
+ .hero-photo{position:absolute;inset:0 24px 24px 0;width:calc(100% - 24px);height:310px;border-radius:24px}
+ .hero-logo{width:100px;height:100px;padding:9px;border-radius:17px}
+ .float-card{top:14px;right:8px;padding:10px 12px;max-width:220px}
+ .trust-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .trust-item{border-bottom:1px solid var(--line);padding:16px 10px}
+ .trust-item:nth-child(2){border-right:0}.trust-item:nth-child(3),.trust-item:nth-child(4){border-bottom:0}
+ section{padding:60px 0}
+ .tracks,.benefit-grid,.faqs,.track-detail-grid{grid-template-columns:1fr}
+ .track img{height:220px}
+ .feature{grid-template-columns:1fr;gap:26px}
+ .feature-photo{height:300px}
+ .process{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cta-band{grid-template-columns:1fr;padding:28px 22px;border-radius:22px}
+ .contact{grid-template-columns:1fr;padding:24px 18px;gap:22px}
+ .contact h2{font-size:32px}
+ .enquiry-form{padding:18px}
+ .foot{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:420px){
+ .hero h1{font-size:39px}
+ .hero-visual{min-height:290px}
+ .hero-photo{height:265px}
+ .float-card{max-width:195px;font-size:12px}
+ .process{grid-template-columns:1fr 1fr}
+ .form-actions{display:grid;grid-template-columns:1fr}
+ .form-actions .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style>
 </head>
 <body><header><div class="wrap nav">
@@ -252,7 +363,7 @@ footer{background:#092f35;color:#d7ebe5;padding:34px 0 42px}
 </div></section>
 <section id="about"><div class="wrap"><div class="section-head"><span class="eyebrow">Why Gene Epoch</span><h2>Build a stronger foundation for your next step.</h2><p>Practical learning can help connect classroom concepts with the tools, methods and questions used across life sciences.</p></div>
 <div class="benefit-grid"><div class="benefit"><span class="symbol">🧪</span><h3>Practical skill development</h3><p>Get familiar with laboratory techniques and computational tools listed within your selected track.</p></div><div class="benefit"><span class="symbol">🧬</span><h3>Research-oriented thinking</h3><p>Learn to connect a research question with methods, observations and interpretation.</p></div><div class="benefit"><span class="symbol">🌱</span><h3>Explore interdisciplinary science</h3><p>See how biology, data, chemistry and technology connect across modern life-science fields.</p></div></div></div></section>
-<div class="wrap"><div class="cta-band"><div><h2>Find the track that fits your curiosity.</h2><p>Ask us about current batches, eligibility, duration, fees and programme details.</p></div><a class="btn" href=" #contact">Get programme details ↗</a></div></div>
+<div class="wrap"><div class="cta-band"><div><h2>Find the track that fits your curiosity.</h2><p>Ask us about current batches, eligibility, duration, fees and programme details.</p></div><a class="btn" href="#contact">Get programme details ↗</a></div></div>
 <section id="programme-details" class="programme-details"><div class="wrap"><div class="section-head"><span class="eyebrow">Plan your learning</span><h2>Programme details</h2><p>Contact us for the latest details and confirmation for the next available batch.</p></div><div class="programme-grid">
 <div><span>Duration</span><strong>Contact us for the latest details</strong></div>
 <div><span>Mode</span><strong>Contact us for the latest details</strong></div>
@@ -308,4 +419,22 @@ toggle.addEventListener("click",function(){
 });
 menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){menu.hidden=true;toggle.setAttribute("aria-expanded","false");toggle.setAttribute("aria-label","Open navigation menu");});});
 })();</script>
+
+<script>
+/* Subtle reveal motion; content remains visible when motion is reduced or JS is unavailable. */
+(function(){
+ var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ if(reduce||!("IntersectionObserver" in window))return;
+ var items=document.querySelectorAll(".section-head,.track,.feature-photo,.feature>div,.benefit,.cta-band,.faq,.contact");
+ items.forEach(function(el){el.classList.add("ge-reveal");});
+ var style=document.createElement("style");
+ style.textContent=".ge-reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}.ge-reveal.ge-visible{opacity:1;transform:translateY(0)}";
+ document.head.appendChild(style);
+ var observer=new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add("ge-visible");observer.unobserve(entry.target);}});
+ },{threshold:.12,rootMargin:"0px 0px -35px 0px"});
+ items.forEach(function(el){observer.observe(el);});
+})();
+</script>
+
 </body></html>

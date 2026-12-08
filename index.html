@@ -284,9 +284,9 @@ footer{background:#092f35;color:#d7ebe5;padding:34px 0 42px}
 var formEl=document.getElementById("enquiryForm");
 function enquiryMessage(){
  var d=new FormData(formEl);
- return "Gene Epoch programme enquiry\\n\\nName: "+(d.get("name")||"")+
- "\\nEmail: "+(d.get("email")||"")+"\\nCollege: "+(d.get("college")||"")+
- "\\nInterested track: "+(d.get("track")||"")+"\\nEnquiry: "+(d.get("message")||"");
+ return "Gene Epoch programme enquiry\n\nName: "+(d.get("name")||"")+
+ "\nEmail: "+(d.get("email")||"")+"\nCollege: "+(d.get("college")||"")+
+ "\nInterested track: "+(d.get("track")||"")+"\nEnquiry: "+(d.get("message")||"");
 }
 formEl.addEventListener("submit",function(e){
  e.preventDefault();

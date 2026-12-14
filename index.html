@@ -28,6 +28,38 @@ section{padding:clamp(68px,8vw,108px) 0}#programmes{background:var(--paper)}.sec
 .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:50;background:#d5f36a;color:#092a27;text-decoration:none;font:700 12px 'Plus Jakarta Sans',sans-serif;padding:13px 18px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.18);transition:transform .2s}.whatsapp-float:hover{transform:translateY(-3px)}
 footer{padding:28px 0 38px;background:#06171e;color:#9db2b0;font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.footbrand{display:flex;align-items:center;gap:10px;color:#fff;font:700 15px 'Plus Jakarta Sans',sans-serif}.footbrand img{width:34px;height:34px;object-fit:cover;border-radius:50%}.social{display:flex;gap:18px}.social a{color:#b8d6ce;text-decoration:none;font-weight:600}.social a:hover{color:var(--lime)}
 .ge-reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}.ge-reveal.ge-visible{opacity:1;transform:translateY(0)}
+
+/* Featured Bioinformatics webinar — uses the existing Gene Epoch palette and components. */
+#bioinformatics-webinar{background:#eaf2ee}
+.webinar-panel{display:grid;grid-template-columns:1.08fr .92fr;gap:28px;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.webinar-main{padding:clamp(26px,4vw,46px)}
+.webinar-kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:#e8f6f1;color:#087f68;font-size:10px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}
+.webinar-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(0,185,149,.12)}
+.webinar-main h2{font-size:clamp(34px,4.5vw,56px);font-weight:700;letter-spacing:-.06em;margin:20px 0 14px;max-width:650px}
+.webinar-main h2 em{font-style:normal;color:#078a70}
+.webinar-lead{max-width:620px;color:var(--muted);font-size:15px;line-height:1.8;margin:0 0 24px}
+.webinar-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:25px 0}
+.webinar-meta>div{padding:14px;background:#f4f7f4;border:1px solid var(--line);border-radius:13px}
+.webinar-meta small{display:block;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.webinar-meta strong{display:block;margin-top:5px;font:800 14px 'Plus Jakarta Sans',sans-serif;color:var(--ink)}
+.webinar-topics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:22px}
+.webinar-topic{padding:15px;background:#f4f7f4;border:1px solid var(--line);border-radius:14px}
+.webinar-topic b{display:block;font:700 13px 'Plus Jakarta Sans',sans-serif}
+.webinar-topic p{margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.6}
+.webinar-side{background:var(--deep);color:#fff;padding:clamp(25px,3.5vw,40px);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.webinar-side:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(0,185,149,.35);border-radius:50%;right:-90px;top:-80px;box-shadow:0 0 0 28px rgba(0,185,149,.05),0 0 0 56px rgba(0,185,149,.035)}
+.webinar-side>*{position:relative;z-index:1}
+.webinar-side .eyebrow{color:var(--lime)}
+.webinar-side h3{font-size:clamp(25px,3vw,34px);margin:14px 0 10px}
+.webinar-side p{color:#b7ccc9;font-size:13px;line-height:1.75}
+.webinar-audience{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.webinar-audience span{padding:7px 11px;border:1px solid rgba(255,255,255,.2);border-radius:999px;color:#e5f1ed;font-size:10px;font-weight:700}
+.webinar-demo{margin-top:22px;padding:17px;border:1px solid rgba(255,255,255,.15);border-radius:15px;background:rgba(255,255,255,.06)}
+.webinar-demo b{display:block;color:var(--lime);font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.webinar-demo p{margin:6px 0 0}
+.webinar-note{margin:14px 0 0!important;font-size:11px!important}
+@media(max-width:720px){.webinar-panel{grid-template-columns:1fr}.webinar-meta{grid-template-columns:1fr}.webinar-meta>div{display:flex;justify-content:space-between;align-items:center;gap:10px}.webinar-meta strong{margin:0;text-align:right}.webinar-topics{grid-template-columns:1fr}.webinar-side{min-height:390px}}
+
 @media(max-width:980px){.navlinks{gap:18px}.hero>div:first-child{width:85%}.tracks{grid-template-columns:repeat(2,minmax(0,1fr))}.programme-grid{grid-template-columns:repeat(3,1fr)}.feature{gap:34px}.feature-photo{height:430px}}
 @media(max-width:720px){.wrap{width:min(100% - 34px,560px)}.nav{height:68px}.brand{font-size:18px}.brand img{width:39px;height:39px}.navlinks,.nav-cta{display:none}.menu-toggle{display:block}.hero{min-height:calc(100svh - 68px);padding:66px 24px 70px}.hero>div:first-child{width:100%;max-width:590px}.hero h1{font-size:clamp(46px,12vw,66px)}.hero-copy{font-size:15px}.hero-note{gap:11px 16px}.trust-row{grid-template-columns:repeat(2,1fr)}.trust-item{padding:15px 8px;border-bottom:1px solid var(--line)}.trust-item:first-child{padding-left:8px}.trust-item:nth-child(2){border-right:0}.trust-item:nth-child(3),.trust-item:nth-child(4){border-bottom:0}.trust-icon{width:36px;height:36px;flex-basis:36px}.tracks{grid-template-columns:1fr}.track>img{height:220px}.feature{grid-template-columns:1fr}.feature-photo{height:310px;border-radius:8px 58px 8px 8px}.benefit-grid{grid-template-columns:1fr}.cta-band{width:calc(100% - 34px);display:grid;gap:20px;padding:28px}.cta-band .btn{justify-self:start}.programme-grid{grid-template-columns:repeat(2,1fr)}.faqs{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}.social{flex-wrap:wrap}}
 @media(max-width:390px){.hero{padding-inline:19px}.hero h1{font-size:43px}.actions .btn{width:100%}.programme-grid{grid-template-columns:1fr}.form-actions .btn{width:100%}.whatsapp-float{right:12px;bottom:12px}}
@@ -36,9 +68,9 @@ footer{padding:28px 0 38px;background:#06171e;color:#9db2b0;font-size:12px}.foot
 </head>
 <body><header><div class="wrap nav">
 <a class="brand" href="#home"><img alt="Gene Epoch logo" src="data:image/jpeg;base64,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" alt="Gene Epoch logo">Gene Epoch</a>
-<nav class="navlinks" aria-label="Main navigation"><a href="#programmes">Programmes</a><a href="#experience">Experience</a><a href="#about">Why Gene Epoch</a><a class="about-nav" href="/about.html">About Gene Epoch ↗</a><a href="#contact">Contact</a></nav>
+<nav class="navlinks" aria-label="Main navigation"><a href="#programmes">Programmes</a><a href="#experience">Experience</a><a href="#about">Why Gene Epoch</a><a href="#bioinformatics-webinar">Free webinar</a><a class="about-nav" href="/about.html">About Gene Epoch ↗</a><a href="#contact">Contact</a></nav>
 <a class="nav-cta" href="#contact">Enquire now ↗</a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span><span></span></button>
-<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden><a href="#programmes">Programmes</a><a href="#experience">Experience</a><a href="#about">Why Gene Epoch</a><a href="/about.html">About Gene Epoch ↗</a><a href="#contact">Contact</a></nav>
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden><a href="#programmes">Programmes</a><a href="#experience">Experience</a><a href="#about">Why Gene Epoch</a><a href="#bioinformatics-webinar">Free webinar</a><a href="/about.html">About Gene Epoch ↗</a><a href="#contact">Contact</a></nav>
 </div></header>
 <main id="home">
 <div class="wrap hero">
@@ -72,6 +104,35 @@ footer{padding:28px 0 38px;background:#06171e;color:#9db2b0;font-size:12px}.foot
 </div></section>
 <section id="about"><div class="wrap"><div class="section-head"><span class="eyebrow">Why Gene Epoch</span><h2>Build a stronger foundation for your next step.</h2><p>Practical learning can help connect classroom concepts with the tools, methods and questions used across life sciences.</p></div>
 <div class="benefit-grid"><div class="benefit"><span class="symbol">🧪</span><h3>Practical skill development</h3><p>Get familiar with laboratory techniques and computational tools listed within your selected track.</p></div><div class="benefit"><span class="symbol">🧬</span><h3>Research-oriented thinking</h3><p>Learn to connect a research question with methods, observations and interpretation.</p></div><div class="benefit"><span class="symbol">🌱</span><h3>Explore interdisciplinary science</h3><p>See how biology, data, chemistry and technology connect across modern life-science fields.</p></div></div></div></section>
+
+<section id="bioinformatics-webinar"><div class="wrap">
+<div class="section-head"><span class="eyebrow">Free online introduction · 1 hour</span><h2>Introduction to <em>Bioinformatics.</em></h2><p>Discover where biology meets data in a beginner-friendly session. Explore how researchers work with gene sequences, biological databases and tools used in modern life-science research.</p></div>
+<div class="webinar-panel">
+<div class="webinar-main">
+<span class="webinar-kicker">Live on Google Meet · Free webinar</span>
+<h2>Read genes. Explore data. <em>Discover possibilities.</em></h2>
+<p class="webinar-lead">A one-hour introductory session for learners curious about genomics, sequence analysis and computational biology. No coding experience is needed.</p>
+<div class="webinar-meta">
+<div><small>Date</small><strong>Wednesday, 16 December 2026</strong></div>
+<div><small>Time</small><strong>11:00 AM IST</strong></div>
+<div><small>Duration</small><strong>1 hour · Online</strong></div>
+</div>
+<div class="section-head" style="margin:26px 0 0"><span class="eyebrow">What you’ll discover</span></div>
+<div class="webinar-topics">
+<div class="webinar-topic"><b>What is bioinformatics?</b><p>How computers help us study DNA, genes and protein data.</p></div>
+<div class="webinar-topic"><b>Why it matters</b><p>Connections to genomics, disease research and drug discovery.</p></div>
+<div class="webinar-topic"><b>Careers it opens</b><p>Research, pharmaceuticals, biotechnology and healthcare.</p></div>
+<div class="webinar-topic"><b>How to get started</b><p>An introduction to free databases and beginner-friendly tools.</p></div>
+</div>
+<div class="webinar-demo"><b>Live tool walkthrough · NCBI &amp; BLAST</b><p>See how a gene sequence can be searched and compared with biological sequence databases.</p></div>
+</div>
+<aside class="webinar-side">
+<div><span class="eyebrow">Who should join · No coding needed</span><h3>Start exploring the world of bioinformatics.</h3><p>Open to learners interested in life sciences and computational biology.</p>
+<div class="webinar-audience"><span>Life sciences</span><span>Biotechnology</span><span>Microbiology</span><span>Biochemistry</span><span>Pharmacy</span><span>UG · PG · PhD</span></div></div>
+<div><a class="btn" href="https://wa.me/919791897305?text=Hi%20Gene%20Epoch%2C%20I%20would%20like%20to%20register%20for%20the%20free%20Introduction%20to%20Bioinformatics%20webinar%20on%2016%20December%202026." target="_blank" rel="noopener noreferrer">Register free ↗</a><p class="webinar-note">Contact Gene Epoch on WhatsApp to register. The Google Meet link will be shared after registration.</p><div class="webinar-demo"><b>Coming next · 21 December 2026</b><p>Our two-week hands-on Bioinformatics Internship begins soon. Contact us for programme details.</p></div></div>
+</aside>
+</div></div></section>
+
 <div class="wrap"><div class="cta-band"><div><h2>Find the track that fits your curiosity.</h2><p>Ask us about current batches, eligibility, duration, fees and programme details.</p></div><a class="btn" href="#contact">Get programme details ↗</a></div></div>
 <section id="programme-details" class="programme-details"><div class="wrap"><div class="section-head"><span class="eyebrow">Plan your learning</span><h2>Programme details</h2><p>Contact us for the latest details and confirmation for the next available batch.</p></div><div class="programme-grid">
 <div><span>Duration</span><strong>Contact us for the latest details</strong></div>

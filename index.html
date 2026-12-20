@@ -64,6 +64,8 @@ footer{padding:28px 0 38px;background:#06171e;color:#9db2b0;font-size:12px}.foot
 @media(max-width:720px){.wrap{width:min(100% - 34px,560px)}.nav{height:68px}.brand{font-size:18px}.brand img{width:39px;height:39px}.navlinks,.nav-cta{display:none}.menu-toggle{display:block}.hero{min-height:calc(100svh - 68px);padding:66px 24px 70px}.hero>div:first-child{width:100%;max-width:590px}.hero h1{font-size:clamp(46px,12vw,66px)}.hero-copy{font-size:15px}.hero-note{gap:11px 16px}.trust-row{grid-template-columns:repeat(2,1fr)}.trust-item{padding:15px 8px;border-bottom:1px solid var(--line)}.trust-item:first-child{padding-left:8px}.trust-item:nth-child(2){border-right:0}.trust-item:nth-child(3),.trust-item:nth-child(4){border-bottom:0}.trust-icon{width:36px;height:36px;flex-basis:36px}.tracks{grid-template-columns:1fr}.track>img{height:220px}.feature{grid-template-columns:1fr}.feature-photo{height:310px;border-radius:8px 58px 8px 8px}.benefit-grid{grid-template-columns:1fr}.cta-band{width:calc(100% - 34px);display:grid;gap:20px;padding:28px}.cta-band .btn{justify-self:start}.programme-grid{grid-template-columns:repeat(2,1fr)}.faqs{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}.social{flex-wrap:wrap}}
 @media(max-width:390px){.hero{padding-inline:19px}.hero h1{font-size:43px}.actions .btn{width:100%}.programme-grid{grid-template-columns:1fr}.form-actions .btn{width:100%}.whatsapp-float{right:12px;bottom:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.ge-reveal{opacity:1;transform:none}}
+
+@media(max-width:720px){#register-payment .payment-layout{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body><header><div class="wrap nav">
@@ -147,6 +149,38 @@ footer{padding:28px 0 38px;background:#06171e;color:#9db2b0;font-size:12px}.foot
 <div class="faq"><b>What are the duration and fees?</b><p>Duration, fees and batch dates are not listed here. Please contact Gene Epoch for the latest details.</p></div>
 <div class="faq"><b>How do I apply?</b><p>Send an enquiry through WhatsApp, email or Instagram. The team can share the current application process.</p></div>
 </div></div></section>
+
+<section id="register-payment" style="background:#eaf2ee">
+ <div class="wrap">
+  <div class="section-head"><span class="eyebrow">Register for a programme</span><h2>Complete your registration</h2><p>Choose your registration type, pay using your UPI app, then submit the UPI transaction reference. Your seat is confirmed only after Gene Epoch verifies the payment.</p></div>
+  <div class="payment-layout" style="display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start">
+   <div class="enquiry-form">
+    <label>Registration type<select id="geFeeType"><option value="3000">Individual registration — ₹3,000</option><option value="10000">Group of 4 — ₹10,000</option></select></label>
+    <div style="padding:18px;background:#f2f7f4;border-radius:14px"><small style="color:#62757a">Amount to pay</small><div id="geAmount" style="font-size:32px;font-weight:800;color:#087f68">₹3,000</div><small>Payee: KARTHIKEYAN · UPI</small></div>
+    <a id="gePayLink" class="btn" style="width:100%" href="upi://pay?pa=9791897305%40ptsbi&amp;pn=KARTHIKEYAN&amp;cu=INR&amp;am=3000">Pay with UPI app ↗</a>
+    <p class="form-note">If the app link does not open, scan the QR code or copy the UPI ID: <b>9791897305@ptsbi</b></p>
+    <button type="button" class="btn whatsapp-btn" style="width:100%;cursor:pointer" id="geCopyUpi">Copy UPI ID</button>
+   </div>
+   <div class="enquiry-form" style="text-align:center">
+    <h3 style="margin:0">Scan to pay</h3>
+    <img id="geUpiQr" alt="Gene Epoch UPI payment QR code" width="260" height="260" style="width:min(100%,260px);height:auto;margin:12px auto;background:white" src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&amp;data=upi%3A%2F%2Fpay%3Fpa%3D9791897305%2540ptsbi%26pn%3DKARTHIKEYAN%26cu%3DINR%26am%3D3000">
+    <p class="form-note">Scan using Google Pay, PhonePe, Paytm or another UPI app. Confirm the payee name before paying.</p>
+   </div>
+  </div>
+  <form class="enquiry-form" id="gePaymentForm" style="margin-top:22px">
+   <h3 style="margin:0">Submit payment details</h3>
+   <label>Full name<input name="name" required maxlength="120" autocomplete="name"></label>
+   <label>Email address<input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+   <label>College / Institution<input name="college" maxlength="180"></label>
+   <label>Programme / learning track<input name="track" required maxlength="180" placeholder="Enter the programme"></label>
+   <label>UPI transaction ID / UTR<input name="utr" required minlength="8" maxlength="80" placeholder="Enter the UPI transaction reference"></label>
+   <label>Amount paid<select name="amount" required><option value="3000">₹3,000 — Individual</option><option value="10000">₹10,000 — Group of 4</option></select></label>
+   <button class="btn" type="submit" id="geSubmitPayment">Submit for payment verification</button>
+   <p class="form-note">Submitting this form does not itself confirm payment. Gene Epoch will verify the transaction before confirming your seat.</p>
+   <p id="gePaymentStatus" class="form-status" role="status" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
 <section id="contact"><div class="wrap contact">
 <div class="contact-intro"><span class="eyebrow">Start a conversation</span><h2>Let’s talk about your next learning step.</h2><p>Tell us your course, year of study and the track you are interested in. We’ll help you find the right programme information.</p>
 <div class="contact-links">
@@ -230,5 +264,19 @@ menu.querySelectorAll("a").forEach(function(a){a.addEventListener("click",functi
 </script>
 
 
+
+
+<script>
+(function(){
+ const fee=document.getElementById("geFeeType"), amount=document.getElementById("geAmount"), link=document.getElementById("gePayLink"), qr=document.getElementById("geUpiQr");
+ function update(){const a=fee.value;amount.textContent="₹"+Number(a).toLocaleString("en-IN");const uri="upi://pay?pa=9791897305@ptsbi&pn=KARTHIKEYAN&cu=INR&am="+a;link.href=uri;qr.src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data="+encodeURIComponent(uri);}
+ fee.addEventListener("change",update);update();
+ document.getElementById("geCopyUpi").addEventListener("click",async function(){try{await navigator.clipboard.writeText("9791897305@ptsbi");this.textContent="UPI ID copied";}catch(e){this.textContent="UPI ID: 9791897305@ptsbi";}});
+ const form=document.getElementById("gePaymentForm"), status=document.getElementById("gePaymentStatus"), submit=document.getElementById("geSubmitPayment");
+ form.addEventListener("submit",async function(e){e.preventDefault();if(!form.reportValidity())return;submit.disabled=true;submit.textContent="Submitting…";status.textContent="";status.classList.remove("error");
+ try{const data=Object.fromEntries(new FormData(form).entries());const response=await fetch("/api/submit-upi-payment",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});const result=await response.json();if(!response.ok)throw new Error(result.error||"Unable to submit payment details.");status.textContent="Payment details submitted. Gene Epoch will verify the UPI transaction and email you the result.";form.reset();}
+ catch(err){status.textContent=err.message;status.classList.add("error");}finally{submit.disabled=false;submit.textContent="Submit for payment verification";}});
+})();
+</script>
 
 </body></html>
